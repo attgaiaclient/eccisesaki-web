@@ -1,0 +1,232 @@
+---
+const pricingPlans = [
+	{
+		title: 'キンダークラス(年少)',
+		subtitle: '2〜3歳向け',
+		price: '7,800',
+		features: [
+			'週1回・40分レッスン',
+			'教材費込み',
+			'親子参加型',
+			'少人数制(最大6名)'
+		]
+	},
+	{
+		title: 'キンダークラス(年中・年長)',
+		subtitle: '4〜5歳向け',
+		price: '8,800',
+		features: [
+			'週1回・45分レッスン',
+			'教材費込み',
+			'基本的な英語表現',
+			'少人数制(最大6名)'
+		]
+	},
+	{
+		title: '小学生低学年クラス',
+		subtitle: '小学1〜3年生向け',
+		price: '10,800',
+		features: [
+			'週1回・60分レッスン',
+			'教材費込み',
+			'フォニックス学習',
+			'少人数制(最大6名)'
+		]
+	},
+	{
+		title: '小学生高学年クラス',
+		subtitle: '小学4〜6年生向け',
+		price: '11,800',
+		features: [
+			'週1回・60分レッスン',
+			'教材費込み',
+			'英検対策',
+			'少人数制(最大6名)'
+		]
+	},
+	{
+		title: '読み書きプラス',
+		subtitle: '英語の読み書きを強化',
+		price: '12,800',
+		features: [
+			'週1回・75分レッスン',
+			'教材費込み',
+			'読解・作文強化',
+			'少人数制(最大6名)'
+		]
+	},
+	{
+		title: '中学生クラス',
+		subtitle: '中学1〜3年生向け',
+		price: '13,800',
+		features: [
+			'週1回・90分レッスン',
+			'教材費込み',
+			'英検準2級・2級対策',
+			'少人数制(最大6名)'
+		]
+	}
+];
+---
+
+<section id="pricing" class="pricing">
+	<div class="container">
+		<div class="section-header">
+			<p class="section-label">料金プラン</p>
+			<h2 class="section-title">Best Prices for Better Growth</h2>
+		</div>
+
+		<div class="pricing-grid">
+			{pricingPlans.map(plan => (
+				<div class="pricing-card">
+					<h3 class="plan-title">{plan.title}</h3>
+					<p class="plan-subtitle">{plan.subtitle}</p>
+
+					<div class="plan-price">
+						<span class="currency">¥</span>
+						<span class="amount">{plan.price}</span>
+						<span class="period">/月額</span>
+					</div>
+
+					<ul class="plan-features">
+						{plan.features.map(feature => (
+							<li>✓ {feature}</li>
+						))}
+					</ul>
+				</div>
+			))}
+		</div>
+
+		<div class="pricing-notes">
+			<p>※ 入会金: 10,000円(兄弟姉妹は5,000円)</p>
+			<p>※ すべてのコースは無料体験レッスンをご利用いただけます</p>
+		</div>
+	</div>
+</section>
+
+<style>
+	.pricing {
+		padding: var(--spacing-xl) 0;
+		background: var(--bg-light);
+	}
+
+	.container {
+		max-width: 1200px;
+		margin: 0 auto;
+		padding: 0 var(--spacing-sm);
+	}
+
+	.section-header {
+		text-align: center;
+		margin-bottom: var(--spacing-lg);
+	}
+
+	.section-label {
+		color: var(--primary-color);
+		font-size: 0.9rem;
+		font-weight: 500;
+		margin-bottom: var(--spacing-xs);
+		text-transform: uppercase;
+		letter-spacing: 1px;
+	}
+
+	.section-title {
+		font-size: 2.5rem;
+		color: var(--text-dark);
+		margin-bottom: var(--spacing-md);
+		font-weight: 700;
+	}
+
+	.pricing-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+		gap: var(--spacing-md);
+		margin-bottom: var(--spacing-lg);
+	}
+
+	.pricing-card {
+		background: #fff;
+		border-radius: 16px;
+		padding: var(--spacing-lg);
+		box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+		transition: transform 0.3s ease, box-shadow 0.3s ease;
+	}
+
+	.pricing-card:hover {
+		transform: translateY(-8px);
+		box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+	}
+
+	.plan-title {
+		font-size: 1.25rem;
+		color: var(--text-dark);
+		margin-bottom: var(--spacing-xs);
+		font-weight: 700;
+	}
+
+	.plan-subtitle {
+		font-size: 0.9rem;
+		color: var(--text-light);
+		margin-bottom: var(--spacing-md);
+	}
+
+	.plan-price {
+		margin-bottom: var(--spacing-md);
+		display: flex;
+		align-items: baseline;
+		gap: 0.25rem;
+	}
+
+	.currency {
+		font-size: 1.5rem;
+		color: var(--text-dark);
+		font-weight: 600;
+	}
+
+	.amount {
+		font-size: 2.5rem;
+		color: var(--text-dark);
+		font-weight: 700;
+	}
+
+	.period {
+		font-size: 1rem;
+		color: var(--text-light);
+	}
+
+	.plan-features {
+		list-style: none;
+	}
+
+	.plan-features li {
+		padding: var(--spacing-xs) 0;
+		color: var(--text-dark);
+		font-size: 0.95rem;
+		display: flex;
+		align-items: flex-start;
+		gap: 0.5rem;
+	}
+
+	.pricing-notes {
+		text-align: center;
+		margin-top: var(--spacing-lg);
+	}
+
+	.pricing-notes p {
+		color: var(--text-light);
+		font-size: 0.95rem;
+		margin-bottom: var(--spacing-xs);
+	}
+
+	@media (max-width: 768px) {
+		.section-title {
+			font-size: 2rem;
+		}
+
+		.pricing-grid {
+			grid-template-columns: 1fr;
+		}
+	}
+</style>
+
+

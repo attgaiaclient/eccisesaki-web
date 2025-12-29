@@ -1,0 +1,214 @@
+---
+---
+<section id="contact" class="contact">
+	<div class="container">
+		<div class="contact-content">
+			<div class="line-section">
+				<div class="line-wrapper">
+					<h2 class="line-title">無料体験レッスンお申し込み・お問い合わせ</h2>
+					<p class="line-description">
+						まずは無料体験レッスンで、お子様に合うかお確かめください。
+					</p>
+					<p class="line-description">
+						LINE@からお気軽にお申し込み・お問い合わせいただけます。
+					</p>
+					<a href="https://line.me/R/ti/p/@your-line-id" target="_blank" rel="noopener noreferrer" class="line-button">
+						<span class="line-icon">📱</span>
+						<span class="line-text">LINE@でお問い合わせ</span>
+					</a>
+					<p class="line-note">
+						※ LINEアプリがインストールされている必要があります
+					</p>
+					<p class="trial-note">
+						※無料体験レッスンは授業スケジュールとの兼ね合いで土日のどちらかとなります。予めご了承ください。
+					</p>
+
+					<div class="phone-section">
+						<h3 class="phone-title">お電話でのお問い合わせはこちら</h3>
+						<div class="phone-number">
+							<span class="phone-icon">📞</span>
+							<a href="tel:05071089143" class="phone-text">050-7108-9143</a>
+						</div>
+						<p class="phone-note">
+							※レッスン中はお電話がつながらない場合があります。<br />
+							お電話がつながらない場合は、フリーコール：<a href="tel:0120415144">0120-415-144</a>からも受け付けております。
+						</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<style>
+	.contact {
+		padding: var(--spacing-xl) 0;
+		background: #fff;
+	}
+
+	.container {
+		max-width: 1200px;
+		margin: 0 auto;
+		padding: 0 var(--spacing-sm);
+	}
+
+	.contact-content {
+		display: flex;
+		justify-content: center;
+		align-items: center;
+	}
+
+	.line-section {
+		background: var(--bg-light);
+		padding: var(--spacing-xl);
+		border-radius: 16px;
+		box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+		max-width: 900px;
+		width: 100%;
+	}
+
+	.line-wrapper {
+		text-align: center;
+		width: 100%;
+	}
+
+	.line-title {
+		font-size: 2rem;
+		color: var(--text-dark);
+		margin-bottom: var(--spacing-sm);
+		font-weight: 700;
+		white-space: nowrap;
+	}
+
+	.line-description {
+		font-size: 0.95rem;
+		color: var(--text-light);
+		line-height: 1.6;
+		margin-bottom: var(--spacing-lg);
+	}
+
+	.line-button {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		gap: var(--spacing-sm);
+		padding: 1.25rem 2.5rem;
+		background: #06C755;
+		color: #fff;
+		text-decoration: none;
+		border-radius: 50px;
+		font-size: 1.1rem;
+		font-weight: 600;
+		transition: all 0.3s ease;
+		box-shadow: 0 4px 16px rgba(6, 199, 85, 0.3);
+		margin-bottom: var(--spacing-sm);
+	}
+
+	.line-button:hover {
+		background: #05B04A;
+		transform: translateY(-2px);
+		box-shadow: 0 6px 20px rgba(6, 199, 85, 0.4);
+	}
+
+	.line-icon {
+		font-size: 1.5rem;
+	}
+
+	.line-text {
+		font-weight: 600;
+	}
+
+	.line-note {
+		font-size: 0.85rem;
+		color: var(--text-light);
+		margin-top: var(--spacing-sm);
+	}
+
+	.trial-note {
+		font-size: 0.95rem;
+		color: var(--primary-dark);
+		margin-top: var(--spacing-md);
+		line-height: 1.6;
+		font-weight: 600;
+		padding: var(--spacing-sm);
+		background: #fff;
+		border-radius: 8px;
+		border-left: 4px solid var(--primary-color);
+		box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+	}
+
+	.phone-section {
+		margin-top: var(--spacing-lg);
+		padding-top: var(--spacing-lg);
+		border-top: 1px solid var(--border-color);
+	}
+
+	.phone-title {
+		font-size: 1.1rem;
+		color: var(--text-dark);
+		margin-bottom: var(--spacing-sm);
+		font-weight: 600;
+	}
+
+	.phone-number {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: var(--spacing-sm);
+		margin-bottom: var(--spacing-sm);
+	}
+
+	.phone-icon {
+		font-size: 1.5rem;
+	}
+
+	.phone-text {
+		font-size: 1.5rem;
+		color: var(--text-dark);
+		font-weight: 700;
+		letter-spacing: 0.05em;
+		text-decoration: none;
+		transition: color 0.3s ease;
+	}
+
+	.phone-text:hover {
+		color: var(--primary-color);
+	}
+
+	.phone-note a {
+		color: var(--primary-color);
+		text-decoration: none;
+		font-weight: 600;
+		transition: color 0.3s ease;
+	}
+
+	.phone-note a:hover {
+		color: var(--primary-dark);
+		text-decoration: underline;
+	}
+
+	.phone-note {
+		font-size: 0.85rem;
+		color: var(--text-light);
+		line-height: 1.6;
+		margin-top: var(--spacing-xs);
+	}
+
+	@media (max-width: 768px) {
+		.line-section {
+			padding: var(--spacing-lg);
+		}
+
+		.line-title {
+			font-size: 1.75rem;
+			white-space: normal;
+		}
+
+		.line-button {
+			padding: 1rem 2rem;
+			font-size: 1rem;
+		}
+	}
+</style>
+
+

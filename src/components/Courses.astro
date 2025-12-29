@@ -1,0 +1,265 @@
+---
+const courses = [
+	{
+		id: 'kinder-young',
+		title: 'キンダークラス(年少)',
+		description: '2〜3歳向け。親子参加型で歌やダンスを通じて英語に親しみます。',
+		classSize: '最大6名',
+		duration: '40分/週',
+		level: '入門',
+		border: 'yellow'
+	},
+	{
+		id: 'kinder-old',
+		title: 'キンダークラス(年中・年長)',
+		description: '4〜5歳向け。楽しいアクティビティを通じて英語の基礎を学びます。',
+		classSize: '最大6名',
+		duration: '45分/週',
+		level: '入門',
+		border: 'yellow'
+	},
+	{
+		id: 'elementary-lower',
+		title: '小学生低学年クラス',
+		description: '小学1〜3年生向け。フォニックスや基本的な会話練習を行います。',
+		classSize: '最大6名',
+		duration: '60分/週',
+		level: '初級',
+		border: 'default'
+	},
+	{
+		id: 'elementary-upper',
+		title: '小学生高学年クラス',
+		description: '小学4〜6年生向け。英検対策や実践的な英会話を学びます。',
+		classSize: '最大6名',
+		duration: '60分/週',
+		level: '中級',
+		border: 'yellow'
+	},
+	{
+		id: 'reading-writing',
+		title: '読み書きプラス',
+		description: '英語の読み書きを強化したい方向け。読解力と作文力を伸ばします。',
+		classSize: '最大6名',
+		duration: '75分/週',
+		level: '上級',
+		border: 'default'
+	},
+	{
+		id: 'junior-high',
+		title: '中学生クラス',
+		description: '中学1〜3年生向け。学校の授業サポートと英検準2級・2級対策を行います。',
+		classSize: '最大6名',
+		duration: '90分/週',
+		level: '特進',
+		border: 'default'
+	}
+];
+
+const levels = ['入門', '初級', '中級', '上級', '特進'];
+---
+
+<section id="courses" class="courses">
+	<div class="container">
+		<div class="section-header">
+			<p class="section-label">コース紹介</p>
+			<h2 class="section-title">Our Courses</h2>
+			<p class="section-description">
+				お子様の年齢や英語レベルに合わせた最適なコースをご用意しています
+			</p>
+		</div>
+
+		<div class="level-tabs">
+			{levels.map(level => (
+				<div class="level-tab">{level}</div>
+			))}
+		</div>
+
+		<div class="courses-grid">
+			{courses.map(course => (
+				<div class={`course-card ${course.border === 'yellow' ? 'highlighted' : ''}`}>
+					<h3 class="course-title">{course.title}</h3>
+					<p class="course-description">{course.description}</p>
+
+					<div class="course-details">
+						<div class="detail-item">
+							<span class="detail-icon">👥</span>
+							<div class="detail-content">
+								<span class="detail-label">クラス人数</span>
+								<span class="detail-value">{course.classSize}</span>
+							</div>
+						</div>
+						<div class="detail-item">
+							<span class="detail-icon">🕐</span>
+							<div class="detail-content">
+								<span class="detail-label">レッスン時間</span>
+								<span class="detail-value">{course.duration}</span>
+							</div>
+						</div>
+						<div class="detail-item">
+							<span class="detail-icon">📖</span>
+							<div class="detail-content">
+								<span class="detail-label">レベル</span>
+								<span class="detail-value">{course.level}</span>
+							</div>
+						</div>
+					</div>
+				</div>
+			))}
+		</div>
+
+		<p class="footer-note">
+			各コースは無料体験レッスンをご利用いただけます。お気軽にお問い合わせください。
+		</p>
+	</div>
+</section>
+
+<style>
+	.courses {
+		padding: var(--spacing-xl) 0;
+		background: #fff;
+	}
+
+	.container {
+		max-width: 1200px;
+		margin: 0 auto;
+		padding: 0 var(--spacing-sm);
+	}
+
+	.section-header {
+		text-align: center;
+		margin-bottom: var(--spacing-lg);
+	}
+
+	.section-label {
+		color: var(--primary-color);
+		font-size: 0.9rem;
+		font-weight: 500;
+		margin-bottom: var(--spacing-xs);
+		text-transform: uppercase;
+		letter-spacing: 1px;
+	}
+
+	.section-title {
+		font-size: 2.5rem;
+		color: var(--text-dark);
+		margin-bottom: var(--spacing-sm);
+		font-weight: 700;
+	}
+
+	.section-description {
+		font-size: 1.1rem;
+		color: var(--text-light);
+		max-width: 700px;
+		margin: 0 auto;
+	}
+
+	.level-tabs {
+		display: flex;
+		justify-content: center;
+		gap: var(--spacing-sm);
+		margin-bottom: var(--spacing-lg);
+		flex-wrap: wrap;
+	}
+
+	.level-tab {
+		padding: 0.5rem 1.5rem;
+		background: var(--bg-light);
+		border-radius: 50px;
+		color: var(--text-light);
+		font-size: 0.9rem;
+		font-weight: 500;
+	}
+
+	.courses-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+		gap: var(--spacing-md);
+		margin-bottom: var(--spacing-lg);
+	}
+
+	.course-card {
+		background: #fff;
+		border: 2px solid var(--border-color);
+		border-radius: 16px;
+		padding: var(--spacing-lg);
+		transition: all 0.3s ease;
+	}
+
+	.course-card.highlighted {
+		border-color: var(--primary-color);
+	}
+
+	.course-card:hover {
+		transform: translateY(-4px);
+		box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+	}
+
+	.course-title {
+		font-size: 1.5rem;
+		color: var(--text-dark);
+		margin-bottom: var(--spacing-sm);
+		font-weight: 700;
+	}
+
+	.course-description {
+		font-size: 1rem;
+		color: var(--text-light);
+		margin-bottom: var(--spacing-md);
+		line-height: 1.6;
+	}
+
+	.course-details {
+		display: flex;
+		flex-direction: column;
+		gap: var(--spacing-sm);
+	}
+
+	.detail-item {
+		display: flex;
+		align-items: center;
+		gap: var(--spacing-sm);
+	}
+
+	.detail-icon {
+		font-size: 1.5rem;
+		flex-shrink: 0;
+	}
+
+	.detail-content {
+		display: flex;
+		flex-direction: column;
+		flex: 1;
+	}
+
+	.detail-label {
+		font-size: 0.85rem;
+		color: var(--text-light);
+		margin-bottom: 0.25rem;
+	}
+
+	.detail-value {
+		font-size: 1rem;
+		color: var(--text-dark);
+		font-weight: 500;
+	}
+
+	.footer-note {
+		text-align: center;
+		color: var(--text-light);
+		font-size: 1rem;
+		margin-top: var(--spacing-lg);
+	}
+
+	@media (max-width: 768px) {
+		.section-title {
+			font-size: 2rem;
+		}
+
+		.courses-grid {
+			grid-template-columns: 1fr;
+		}
+	}
+</style>
+
+

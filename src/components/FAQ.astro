@@ -1,0 +1,167 @@
+---
+const faqs = [
+	{
+		question: '何歳から通えますか?',
+		answer: '2歳から中学生まで、年齢に応じたコースをご用意しています。'
+	},
+	{
+		question: '英語が全く話せない子でも大丈夫ですか?',
+		answer: 'もちろん大丈夫です。初めてのお子様でも楽しく学べるよう、年齢とレベルに合わせたカリキュラムをご用意しています。'
+	},
+	{
+		question: 'クラスの人数は何人ですか?',
+		answer: '最大6名の少人数制です。一人ひとりに目が届くよう配慮しています。'
+	},
+	{
+		question: '振替レッスンはできますか?',
+		answer: '事前にご連絡いただければ、振替レッスンを受けていただくことが可能です。'
+	},
+	{
+		question: '教材は別途購入が必要ですか?',
+		answer: 'いいえ、月謝に教材費が含まれていますので、別途購入の必要はありません。'
+	},
+	{
+		question: '無料体験レッスンはどのように申し込めますか?',
+		answer: 'LINE@またはお電話でお申し込みいただけます。'
+	},
+	{
+		question: '兄弟姉妹で通う場合の割引はありますか?',
+		answer: 'はい、兄弟姉妹でご入会の場合、入会金が半額(5,000円)になります。'
+	},
+	{
+		question: '途中退会する場合、返金はありますか?',
+		answer: '月謝は月単位での精算となります。詳細はお問い合わせください。'
+	}
+];
+---
+
+<section id="faq" class="faq">
+	<div class="container">
+		<div class="section-header">
+			<p class="section-label">よくある質問</p>
+			<h2 class="section-title">Frequently Asked Questions</h2>
+			<p class="section-description">
+				ECCジュニア伊勢崎に関するよくあるご質問をまとめました。その他のご質問はお気軽にお問い合わせください。
+			</p>
+		</div>
+
+		<div class="faq-list">
+			{faqs.map(faq => (
+				<details class="faq-item">
+					<summary class="faq-question">
+						{faq.question}
+						<span class="faq-icon">▼</span>
+					</summary>
+					<div class="faq-answer">
+						{faq.answer}
+					</div>
+				</details>
+			))}
+		</div>
+	</div>
+</section>
+
+<style>
+	.faq {
+		padding: var(--spacing-xl) 0;
+		background: var(--bg-light);
+	}
+
+	.container {
+		max-width: 900px;
+		margin: 0 auto;
+		padding: 0 var(--spacing-sm);
+	}
+
+	.section-header {
+		text-align: center;
+		margin-bottom: var(--spacing-lg);
+	}
+
+	.section-label {
+		color: var(--primary-color);
+		font-size: 0.9rem;
+		font-weight: 500;
+		margin-bottom: var(--spacing-xs);
+		text-transform: uppercase;
+		letter-spacing: 1px;
+	}
+
+	.section-title {
+		font-size: 2.5rem;
+		color: var(--text-dark);
+		margin-bottom: var(--spacing-sm);
+		font-weight: 700;
+	}
+
+	.section-description {
+		font-size: 1.1rem;
+		color: var(--text-light);
+		line-height: 1.6;
+	}
+
+	.faq-list {
+		display: flex;
+		flex-direction: column;
+		gap: var(--spacing-sm);
+	}
+
+	.faq-item {
+		background: #fff;
+		border-radius: 12px;
+		padding: var(--spacing-md);
+		box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+		transition: box-shadow 0.3s ease;
+	}
+
+	.faq-item:hover {
+		box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+	}
+
+	.faq-item[open] {
+		box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+	}
+
+	.faq-question {
+		font-size: 1.1rem;
+		color: var(--text-dark);
+		font-weight: 600;
+		cursor: pointer;
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		user-select: none;
+	}
+
+	.faq-icon {
+		color: var(--primary-color);
+		font-size: 0.8rem;
+		transition: transform 0.3s ease;
+		flex-shrink: 0;
+		margin-left: var(--spacing-sm);
+	}
+
+	.faq-item[open] .faq-icon {
+		transform: rotate(180deg);
+	}
+
+	.faq-answer {
+		margin-top: var(--spacing-sm);
+		padding-top: var(--spacing-sm);
+		border-top: 1px solid var(--border-color);
+		color: var(--text-light);
+		line-height: 1.6;
+	}
+
+	@media (max-width: 768px) {
+		.section-title {
+			font-size: 2rem;
+		}
+
+		.faq-question {
+			font-size: 1rem;
+		}
+	}
+</style>
+
+

@@ -1,0 +1,251 @@
+---
+---
+<section id="about" class="about">
+	<div class="container">
+		<div class="section-header">
+			<p class="section-label">ECCジュニア伊勢崎について</p>
+			<h2 class="section-title">Our School</h2>
+		</div>
+
+		<div class="about-content">
+			<div class="feature-highlight">
+				<div class="highlight-number">+76</div>
+				<h3 class="highlight-title">楽しいレッスン</h3>
+				<p class="highlight-description">
+					歌やゲーム、クラフトなどのアクティビティを通じて、楽しみながら自然に英語を身につけます。
+				</p>
+			</div>
+
+			<div class="about-description">
+				<p>
+					ECCジュニア伊勢崎では、2歳から中学生までのお子様を対象に、楽しく効果的な英語教育を提供しています。
+					40年以上の実績と独自のカリキュラムで、お子様一人ひとりの英語力を確実に伸ばします。
+				</p>
+
+				<ul class="features-checklist">
+					<li>ECCオリジナル教材による体系的な学習</li>
+					<li>少人数制クラスで一人ひとりに合わせた指導</li>
+					<li>年齢やレベルに合わせたカリキュラム</li>
+					<li>歌、ゲーム、クラフトなどの楽しいアクティビティ</li>
+				</ul>
+			</div>
+
+			<div class="teacher-section">
+				<div class="teacher-card">
+					<img src="/profile.jpg" alt="村山 奈帆子" class="teacher-avatar" />
+					<div class="teacher-info">
+						<h4 class="teacher-name">村山 奈帆子</h4>
+						<p class="teacher-intro">
+							英語が大好き！講師の村山です！アメリカの大学5年間の留学経験を活かし、本場さながらの発音で指導してます。保護者の方にも「うちの子発音がめちゃくちゃ良くなったんですよ♪」と喜んで頂いております。一人一人に合った教育なので初めて英語を習うお子さまはもちろん、ハイレベルな学習も提供しております。是非一度無料体験へお越しくださいませ♪
+						</p>
+						<p class="teacher-note">
+							随時体験レッスン受付中です♪
+						</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="gallery-grid">
+				<div class="gallery-item"></div>
+				<div class="gallery-item"></div>
+				<div class="gallery-item"></div>
+				<div class="gallery-item"></div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<style>
+	.about {
+		padding: var(--spacing-xl) 0;
+		background: var(--bg-light);
+	}
+
+	.container {
+		max-width: 1200px;
+		margin: 0 auto;
+		padding: 0 var(--spacing-sm);
+	}
+
+	.section-header {
+		text-align: center;
+		margin-bottom: var(--spacing-lg);
+	}
+
+	.section-label {
+		color: var(--primary-color);
+		font-size: 0.9rem;
+		font-weight: 500;
+		margin-bottom: var(--spacing-xs);
+		text-transform: uppercase;
+		letter-spacing: 1px;
+	}
+
+	.section-title {
+		font-size: 2.5rem;
+		color: var(--text-dark);
+		margin-bottom: var(--spacing-md);
+		font-weight: 700;
+	}
+
+	.about-content {
+		max-width: 900px;
+		margin: 0 auto;
+	}
+
+	.feature-highlight {
+		text-align: center;
+		margin-bottom: var(--spacing-lg);
+		padding: var(--spacing-lg);
+		background: #fff;
+		border-radius: 16px;
+		box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+	}
+
+	.highlight-number {
+		font-size: 3rem;
+		font-weight: 700;
+		color: var(--primary-color);
+		margin-bottom: var(--spacing-sm);
+	}
+
+	.highlight-title {
+		font-size: 1.8rem;
+		color: var(--text-dark);
+		margin-bottom: var(--spacing-sm);
+		font-weight: 700;
+	}
+
+	.highlight-description {
+		font-size: 1rem;
+		color: var(--text-light);
+		line-height: 1.8;
+	}
+
+	.about-description {
+		background: #fff;
+		padding: var(--spacing-lg);
+		border-radius: 16px;
+		margin-bottom: var(--spacing-lg);
+		box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+	}
+
+	.about-description p {
+		font-size: 1.05rem;
+		color: var(--text-dark);
+		line-height: 1.8;
+		margin-bottom: var(--spacing-md);
+	}
+
+	.features-checklist {
+		list-style: none;
+	}
+
+	.features-checklist li {
+		padding-left: 2rem;
+		position: relative;
+		margin-bottom: var(--spacing-sm);
+		color: var(--text-dark);
+		font-size: 1rem;
+	}
+
+	.features-checklist li::before {
+		content: '✓';
+		color: var(--primary-color);
+		font-weight: bold;
+		font-size: 1.2rem;
+		position: absolute;
+		left: 0;
+	}
+
+	.teacher-section {
+		margin-bottom: var(--spacing-lg);
+	}
+
+	.teacher-card {
+		display: flex;
+		align-items: flex-start;
+		gap: var(--spacing-md);
+		background: #fff;
+		padding: var(--spacing-lg);
+		border-radius: 16px;
+		box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+	}
+
+	.teacher-avatar {
+		width: 150px;
+		height: 150px;
+		object-fit: cover;
+		border-radius: 50%;
+		flex-shrink: 0;
+		border: 4px solid var(--primary-color);
+	}
+
+	.teacher-info {
+		flex: 1;
+	}
+
+	.teacher-name {
+		font-size: 1.5rem;
+		color: var(--text-dark);
+		margin-bottom: var(--spacing-sm);
+		font-weight: 700;
+	}
+
+	.teacher-intro {
+		color: var(--text-dark);
+		font-size: 1rem;
+		line-height: 1.8;
+		margin-bottom: var(--spacing-sm);
+	}
+
+	.teacher-note {
+		color: var(--primary-color);
+		font-size: 0.95rem;
+		font-weight: 600;
+	}
+
+	.gallery-grid {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		gap: var(--spacing-md);
+	}
+
+	.gallery-item {
+		background: #fff;
+		border-radius: 12px;
+		height: 200px;
+		box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+	}
+
+	@media (max-width: 768px) {
+		.section-title {
+			font-size: 2rem;
+		}
+
+		.highlight-number {
+			font-size: 2.5rem;
+		}
+
+		.highlight-title {
+			font-size: 1.5rem;
+		}
+
+		.teacher-card {
+			flex-direction: column;
+			align-items: center;
+			text-align: center;
+		}
+
+		.teacher-avatar {
+			width: 120px;
+			height: 120px;
+		}
+
+		.gallery-grid {
+			grid-template-columns: 1fr;
+		}
+	}
+</style>
+
+

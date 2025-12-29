@@ -1,0 +1,322 @@
+---
+const schools = [
+	{
+		name: 'つなとり教室',
+		image: '/school_tsunatori.jpg',
+		address: '〒372-0818 群馬県伊勢崎市連取元町223-21',
+		phone: '050-7108-9143',
+		phoneNote: '※レッスン中はお電話がつながらない場合があります。お電話がつながらない場合は、フリーコール：0120-415-144からも受け付けております。',
+		courses: [
+			'英語・英会話',
+			'中学英語強化',
+			'英検®対策',
+			'さんすう・計算',
+			'数学・思考力',
+			'かんじ・漢検®',
+			'すらすらマイプリント',
+			'高校生以上の英会話',
+			'50歳／初心者のための英会話',
+			'いきいき脳活',
+			'わくわく英語'
+		]
+	},
+	{
+		name: '赤堀あずま曲沢教室',
+		image: '/school_akabori.jpg',
+		address: '〒379-2203 群馬県伊勢崎市曲沢町1569プレンティーライフB-2',
+		phone: '050-7108-9143',
+		phoneNote: '※レッスン中はお電話がつながらない場合があります。お電話がつながらない場合は、フリーコール：0120-415-144からも受け付けております。',
+		courses: [
+			'英語・英会話',
+			'中学英語強化',
+			'英検®対策',
+			'さんすう・計算',
+			'数学・思考力',
+			'かんじ・漢検®',
+			'すらすらマイプリント',
+			'高校生以上の英会話',
+			'50歳／初心者のための英会話',
+			'いきいき脳活',
+			'わくわく英語'
+		]
+	}
+];
+---
+
+<section id="schools" class="schools">
+	<div class="container">
+		<div class="section-header">
+			<p class="section-label">教室案内</p>
+			<h2 class="section-title">Our School</h2>
+		</div>
+
+		<div class="schools-grid">
+			{schools.map(school => (
+				<div class="school-card">
+					<div class="school-badge">ECCジュニア伊勢崎公式教室</div>
+					<div class="school-image">
+						<img src={school.image} alt={school.name} class="school-photo" />
+					</div>
+					<div class="school-content">
+						<h3 class="school-name">{school.name}</h3>
+
+						<div class="school-info">
+							<div class="info-section">
+								<h4 class="info-section-title">所在地</h4>
+								<div class="info-item">
+									<span class="icon">📍</span>
+									<span>{school.address}</span>
+								</div>
+							</div>
+
+							<div class="info-section">
+								<h4 class="info-section-title">電話番号</h4>
+								<div class="info-item">
+									<span class="icon">📞</span>
+									<a href={`tel:${school.phone.replace(/-/g, '')}`} class="phone-link">{school.phone}</a>
+								</div>
+								<p class="phone-note">
+									※レッスン中はお電話がつながらない場合があります。<br />
+									お電話がつながらない場合は、フリーコール：<a href="tel:0120415144">0120-415-144</a>からも受け付けております。
+								</p>
+							</div>
+
+							<div class="info-section">
+								<h4 class="info-section-title">開講コース</h4>
+								<ul class="courses-list">
+									{school.courses.map(course => (
+										<li>{course}</li>
+									))}
+								</ul>
+							</div>
+						</div>
+
+						<div class="school-actions">
+							<a href="#contact" class="btn-primary">無料体験を予約</a>
+						</div>
+					</div>
+				</div>
+			))}
+		</div>
+	</div>
+</section>
+
+<style>
+	.schools {
+		padding: var(--spacing-xl) 0;
+		background: #fff;
+	}
+
+	.container {
+		max-width: 1200px;
+		margin: 0 auto;
+		padding: 0 var(--spacing-sm);
+	}
+
+	.section-header {
+		text-align: center;
+		margin-bottom: var(--spacing-lg);
+	}
+
+	.section-label {
+		color: var(--primary-color);
+		font-size: 0.9rem;
+		font-weight: 500;
+		margin-bottom: var(--spacing-xs);
+		text-transform: uppercase;
+		letter-spacing: 1px;
+	}
+
+	.section-title {
+		font-size: 2.5rem;
+		color: var(--text-dark);
+		margin-bottom: var(--spacing-sm);
+		font-weight: 700;
+	}
+
+	.section-description {
+		font-size: 1.1rem;
+		color: var(--text-light);
+		max-width: 700px;
+		margin: 0 auto;
+	}
+
+	.schools-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+		gap: var(--spacing-lg);
+		margin-top: var(--spacing-lg);
+	}
+
+	.school-card {
+		background: #fff;
+		border-radius: 16px;
+		box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+		overflow: hidden;
+		transition: transform 0.3s ease, box-shadow 0.3s ease;
+	}
+
+	.school-card:hover {
+		transform: translateY(-8px);
+		box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+	}
+
+	.school-badge {
+		background: var(--bg-light);
+		padding: var(--spacing-xs) var(--spacing-sm);
+		font-size: 0.85rem;
+		color: var(--text-light);
+		text-align: center;
+	}
+
+	.school-image {
+		height: 350px;
+		overflow: hidden;
+		background: var(--bg-light);
+	}
+
+	.school-photo {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		display: block;
+	}
+
+	.school-content {
+		padding: var(--spacing-md);
+	}
+
+	.school-name {
+		font-size: 1.5rem;
+		color: var(--text-dark);
+		margin-bottom: var(--spacing-md);
+		font-weight: 700;
+	}
+
+	.school-info {
+		margin-bottom: var(--spacing-md);
+	}
+
+	.info-section {
+		margin-bottom: var(--spacing-md);
+	}
+
+	.info-section-title {
+		font-size: 1rem;
+		color: var(--text-dark);
+		margin-bottom: var(--spacing-xs);
+		font-weight: 600;
+	}
+
+	.info-item {
+		display: flex;
+		align-items: flex-start;
+		gap: var(--spacing-xs);
+		margin-bottom: var(--spacing-xs);
+		font-size: 0.95rem;
+		color: var(--text-dark);
+	}
+
+	.icon {
+		flex-shrink: 0;
+	}
+
+	.phone-link {
+		color: var(--text-dark);
+		text-decoration: none;
+		transition: color 0.3s ease;
+	}
+
+	.phone-link:hover {
+		color: var(--primary-color);
+	}
+
+	.phone-note {
+		font-size: 0.85rem;
+		color: var(--text-light);
+		margin-top: var(--spacing-xs);
+		line-height: 1.6;
+	}
+
+	.phone-note a {
+		color: var(--primary-color);
+		text-decoration: none;
+		font-weight: 600;
+		transition: color 0.3s ease;
+	}
+
+	.phone-note a:hover {
+		color: var(--primary-dark);
+		text-decoration: underline;
+	}
+
+	.courses-list {
+		list-style: none;
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+	}
+
+	.courses-list li {
+		padding: 0.25rem 0.75rem;
+		background: var(--bg-light);
+		border-radius: 4px;
+		color: var(--text-dark);
+		font-size: 0.9rem;
+	}
+
+	.school-actions {
+		display: flex;
+		gap: var(--spacing-sm);
+	}
+
+	.btn-outline {
+		flex: 1;
+		padding: 0.875rem 1.5rem;
+		border: 2px solid var(--primary-color);
+		color: var(--primary-color);
+		text-decoration: none;
+		border-radius: 50px;
+		text-align: center;
+		font-weight: 500;
+		transition: all 0.3s ease;
+	}
+
+	.btn-outline:hover {
+		background: var(--primary-color);
+		color: #fff;
+	}
+
+	.btn-primary {
+		flex: 1;
+		padding: 0.875rem 1.5rem;
+		background: var(--bg-light);
+		color: var(--text-light);
+		text-decoration: none;
+		border-radius: 50px;
+		text-align: center;
+		font-weight: 500;
+		transition: all 0.3s ease;
+	}
+
+	.btn-primary:hover {
+		background: var(--primary-color);
+		color: #fff;
+	}
+
+	@media (max-width: 768px) {
+		.section-title {
+			font-size: 2rem;
+		}
+
+		.schools-grid {
+			grid-template-columns: 1fr;
+		}
+
+		.school-actions {
+			flex-direction: column;
+		}
+	}
+</style>
+
+

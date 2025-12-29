@@ -1,0 +1,105 @@
+---
+---
+<section class="hero">
+	<div class="container">
+		<div class="hero-content">
+			<h1 class="hero-title">PRIMARY<br />SCHOOL</h1>
+			<p class="hero-description">
+				ECCジュニア伊勢崎でお子様の英語の冒険を今日から始めましょう。
+			</p>
+			<p class="hero-description">
+				楽しく学んで、世界へはばたく力を育てます。
+			</p>
+			<a href="#contact" class="hero-button">無料体験レッスンを予約する</a>
+		</div>
+	</div>
+</section>
+
+<style>
+	.hero {
+		padding: calc(80px + var(--spacing-xl)) 0 var(--spacing-xl);
+		background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('/hero.webp');
+		background-size: cover;
+		background-position: center;
+		background-repeat: no-repeat;
+		text-align: center;
+		min-height: 80vh;
+		display: flex;
+		align-items: center;
+		position: relative;
+	}
+
+	.container {
+		max-width: 1200px;
+		margin: 0 auto;
+		padding: 0 var(--spacing-sm);
+	}
+
+	.hero-content {
+		max-width: 800px;
+		margin: 0 auto;
+	}
+
+	.hero-title {
+		font-size: 4rem;
+		font-weight: 700;
+		color: #fff;
+		margin-bottom: var(--spacing-md);
+		line-height: 1.2;
+		letter-spacing: 2px;
+		text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+	}
+
+	.hero-description {
+		font-size: 1.25rem;
+		color: #fff;
+		margin-bottom: var(--spacing-sm);
+		line-height: 1.8;
+		text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+	}
+
+	.hero-description:last-of-type {
+		margin-bottom: var(--spacing-lg);
+	}
+
+	.hero-button {
+		display: inline-block;
+		background: var(--primary-color);
+		color: #fff;
+		padding: 1rem 2.5rem;
+		border-radius: 50px;
+		text-decoration: none;
+		font-weight: 500;
+		font-size: 1.1rem;
+		transition: all 0.3s ease;
+		box-shadow: 0 8px 20px rgba(243, 156, 18, 0.3);
+	}
+
+	.hero-button:hover {
+		background: var(--primary-dark);
+		transform: translateY(-3px);
+		box-shadow: 0 12px 24px rgba(243, 156, 18, 0.4);
+	}
+
+	@media (max-width: 768px) {
+		.hero {
+			padding: calc(80px + var(--spacing-md)) 0 var(--spacing-md);
+			min-height: 70vh;
+		}
+
+		.hero-title {
+			font-size: 2.5rem;
+		}
+
+		.hero-description {
+			font-size: 1rem;
+		}
+
+		.hero-button {
+			padding: 0.875rem 2rem;
+			font-size: 1rem;
+		}
+	}
+</style>
+
+
